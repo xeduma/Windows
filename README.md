@@ -30,6 +30,7 @@ ncpa.cpl | interfaces réseau
 appwiz.cpl  | unistall program
 compmgmt.msc | gestion ordinateur
 Netplwiz.exe | gestion users
+sysdm.cpl | USER / DOMAINE (rename pc)
 
 
 ## Commande cmd
@@ -74,5 +75,11 @@ DefaultPassword > pwd > OK
 
 DefaultDomainName > fqdn > OK
 
+
+# Domaine AD
+```powershell
+Test-ComputerSecureChannel -Repair -Credential MONDOMAINE\Administrateur
+```
+sinon créer user local > usb > copy utilman cmd > reboot open utilman > créer user admin 
 
 
